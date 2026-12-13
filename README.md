@@ -46,4 +46,4 @@ on top.
 - **LibreSign** — implemented the server setup check flow (32 files) and restructured the project's pull request template
 - **JobNavigator** — moved SSRF DNS validation off the asyncio event loop; added a deterministic résumé audit tool; drafted a rootless Podman / HTTPS-first deployment
 
-📫 [LinkedIn](https://www.linkedin.com/in/guilhermercarvalho/) · dev.gcarvalho@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/guilhermercarvalho/) · [CV](https://guilhermercarvalho.github.io/cv/guilherme-carvalho-cv-en.pdf) · dev.gcarvalho@gmail.com
